@@ -1,3 +1,7 @@
+> [!Important]
+> Il gioco da tavolo Mesos e tutto il relativo materiale grafico è di esclusiva proprietà di Cranio Creations.
+
+
 ## Prova finale di Ingeneria del Software
 ### Funzionalità implementate
 Sono state implementate le seguenti funzionalità:
